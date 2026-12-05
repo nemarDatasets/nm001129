@@ -1,0 +1,31 @@
+{
+  "Name": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Bergum, Annabelle",
+    "Maurer, Anna-Maria",
+    "Peitek, Norman",
+    "Bader, Regine",
+    "Mecklinger, Axel",
+    "Demberg, Vera",
+    "Siegmund, Janet",
+    "Apel, Sven"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.14229849",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.14229848"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-026-50946-9",
+    "https://zenodo.org/doi/10.5281/zenodo.14229848"
+  ],
+  "EthicsApprovals": [
+    "Our study was approved by the ethics committee of the Faculty of Human and Business Sciences at Saarland University. The experiment was conducted according to the relevant guidelines and regulations provided by the ethical review board."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

@@ -1,0 +1,151 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bergum, Annabelle": {
+      "orcid": "0000-0002-9953-4904",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Maurer, Anna-Maria": {
+      "orcid": "0009-0002-0379-5534",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Peitek, Norman": {
+      "orcid": "0000-0001-7828-4558",
+      "affiliations": [
+        {
+          "name": "Saarland University"
+        }
+      ]
+    },
+    "Bader, Regine": {
+      "orcid": "0000-0001-7460-1720",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Mecklinger, Axel": {
+      "orcid": "0009-0002-9945-8371",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Demberg, Vera": {
+      "orcid": "0000-0002-8834-0020",
+      "affiliations": [
+        {
+          "name": "Saarland University"
+        }
+      ]
+    },
+    "Siegmund, Janet": {
+      "orcid": "0000-0002-5815-266X",
+      "affiliations": [
+        {
+          "name": "Chemnitz University of Technology",
+          "identifier": "https://ror.org/00a208s56",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Apel, Sven": {
+      "orcid": "0000-0003-3687-2233",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14229849",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-026-50946-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001129",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001129",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.14229848",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.22 GB (49 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains raw EEG recordings from 24 participants who read program code in an eye-tracking and EEG co-registration paradigm. It supports the analysis of fixation-related potentials, in particular a late frontal positivity elicited by confusing program code. The data are a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers at a sampling rate of 500 Hz and stored in BrainVision format. The task is labelled aocfrp. Event markers are provided in events.tsv. The study was approved by the ethics committee of the Faculty of Human and Business Sciences at Saarland University.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fixation-related potentials"
+    },
+    {
+      "term": "program comprehension"
+    },
+    {
+      "term": "confusing code"
+    },
+    {
+      "term": "late frontal positivity"
+    },
+    {
+      "term": "eye tracking"
+    }
+  ],
+  "source_hash": "fd8f8333e49dab38a86997f77d25c56939f4fd55bf8fb9cf31c11c8e0413ea4d"
+}

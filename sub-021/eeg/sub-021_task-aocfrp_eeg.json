@@ -1,18 +1,27 @@
 {
   "TaskName": "aocfrp",
   "Manufacturer": "Brain Products",
-  "PowerLineFrequency": "n/a",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 500.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 2706.918,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 32,
-  "EOGChannelCount": 0,
+  "EEGReference": "left mastoid",
+  "EEGGround": "AFz",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 28,
+  "EOGChannelCount": 4,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Self-paced reading and output comprehension of 72 Java program code snippets (3 blocks x 24 trials; 36 snippets containing an atom of confusion and 36 semantically equivalent clean snippets) during simultaneous EEG and eye-tracking recording.",
+  "ManufacturersModelName": "BrainAmp DC",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 0.016,
+      "HighCutoffHz": 250.0,
+      "Description": "16-bit BrainAmp DC hardware bandpass filter (0.016-250 Hz)"
+    }
+  }
 }

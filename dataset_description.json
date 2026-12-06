@@ -4,28 +4,31 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Bergum, Annabelle",
-    "Maurer, Anna-Maria",
-    "Peitek, Norman",
-    "Bader, Regine",
-    "Mecklinger, Axel",
-    "Demberg, Vera",
-    "Siegmund, Janet",
-    "Apel, Sven"
+    "Annabelle Bergum",
+    "Anna-Maria Maurer",
+    "Norman Peitek",
+    "Regine Bader",
+    "Axel Mecklinger",
+    "Vera Demberg",
+    "Janet Siegmund",
+    "Sven Apel"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.14229849",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.14229848"
+      "URL": "https://doi.org/10.5281/zenodo.14229849",
+      "Version": "1.0.0"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41598-026-50946-9",
-    "https://zenodo.org/doi/10.5281/zenodo.14229848"
+    "https://doi.org/10.5281/zenodo.14229849",
+    "https://doi.org/10.5281/zenodo.14229848",
+    "https://github.com/brains-on-code/AoC-FRP-Code"
   ],
   "EthicsApprovals": [
     "Our study was approved by the ethics committee of the Faculty of Human and Business Sciences at Saarland University. The experiment was conducted according to the relevant guidelines and regulations provided by the ethical review board."
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

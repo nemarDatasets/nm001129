@@ -14,20 +14,21 @@
     "LongName": "Event sample"
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
-    "LongName": "Event marker value",
-    "Levels": {
-      "1": "Stimulus/S  1",
-      "2": "Stimulus/S  2",
-      "3": "Stimulus/S  3",
-      "4": "Stimulus/S  4",
-      "5": "Stimulus/S  5",
-      "6": "Stimulus/S 11",
-      "7": "Stimulus/S 12"
-    }
+    "LongName": "Numeric trigger value",
+    "Description": "Numeric BrainVision stimulus code integer extracted from the marker string in trial_type (or 'n/a' for New Segment markers)."
   },
   "trial_type": {
-    "Description": "The type, category, or name of the event.",
-    "LongName": "Event category"
+    "LongName": "BrainVision marker string",
+    "Description": "Original BrainVision marker type and description from the .vmrk file.",
+    "Levels": {
+      "New Segment/": "BrainVision recording segment start marker.",
+      "Stimulus/S  1": "BrainVision stimulus trigger marker (Stimulus/S  1) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package).",
+      "Stimulus/S  2": "BrainVision stimulus trigger marker (Stimulus/S  2) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package).",
+      "Stimulus/S  3": "BrainVision stimulus trigger marker (Stimulus/S  3) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package).",
+      "Stimulus/S  4": "BrainVision stimulus trigger marker (Stimulus/S  4) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package).",
+      "Stimulus/S  5": "BrainVision stimulus trigger marker (Stimulus/S  5) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package).",
+      "Stimulus/S 11": "BrainVision stimulus trigger marker (Stimulus/S 11) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package).",
+      "Stimulus/S 12": "BrainVision stimulus trigger marker (Stimulus/S 12) recorded during the atoms-of-confusion Java code reading experiment (not documented per code value in the BIDS EEG archive; synchronized with behavioral/eye-tracking trial logs in the upstream Zenodo package)."
+    }
   }
 }

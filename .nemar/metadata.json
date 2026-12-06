@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
-  "description": "This dataset contains raw EEG recordings from 24 participants who read program code, collected to study fixation-related potentials in response to confusing code. The associated publication reports that confusing program code elicits a late frontal positivity. Data are in BIDS format as BrainVision recordings (500 Hz, about 20.7 hours in total) and are a signal-identical conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Brain Products system at a 500 Hz sampling rate during a program-code reading task (aocfrp). Markers are provided in BrainVision files and in events.tsv.",
+  "description": "Raw BIDS-formatted EEG and EOG recordings from 24 right-handed programmers who read Java code snippets, half of which contained an atom of confusion and half of which were semantically equivalent clean versions. EEG was recorded together with eye tracking, which allows fixation-related potentials to be analyzed. The dataset supports research on the neural correlates of program comprehension and code confusion, including a late frontal positivity.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz with a Brain Products BrainAmp DC amplifier from 28 scalp electrodes (10-20 system, left mastoid reference, AFz ground) and 4 bipolar EOG electrodes. Eye movements were recorded simultaneously with a Tobii Pro Spectrum tracker at 1200 Hz. Each participant read 72 Java snippets across 3 blocks of 24 trials at their own pace, reported the program output, and rated perceived difficulty.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -82,6 +82,82 @@
           "scheme": "ROR"
         }
       ]
+    },
+    "Annabelle Bergum": {
+      "orcid": "0000-0002-9953-4904",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Anna-Maria Maurer": {
+      "orcid": "0009-0002-0379-5534",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Norman Peitek": {
+      "orcid": "0000-0001-7828-4558",
+      "affiliations": [
+        {
+          "name": "Saarland University"
+        }
+      ]
+    },
+    "Regine Bader": {
+      "orcid": "0000-0001-7460-1720",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Axel Mecklinger": {
+      "orcid": "0009-0002-9945-8371",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vera Demberg": {
+      "orcid": "0000-0002-8834-0020",
+      "affiliations": [
+        {
+          "name": "Saarland University"
+        }
+      ]
+    },
+    "Janet Siegmund": {
+      "orcid": "0000-0002-5815-266X",
+      "affiliations": [
+        {
+          "name": "Chemnitz University of Technology",
+          "identifier": "https://ror.org/00a208s56",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sven Apel": {
+      "orcid": "0000-0003-3687-2233",
+      "affiliations": [
+        {
+          "name": "Saarland University",
+          "identifier": "https://ror.org/01jdpyv68",
+          "scheme": "ROR"
+        }
+      ]
     }
   },
   "keywords": [
@@ -95,13 +171,13 @@
       "term": "program comprehension"
     },
     {
-      "term": "code reading"
-    },
-    {
-      "term": "late frontal positivity"
+      "term": "atoms of confusion"
     },
     {
       "term": "eye tracking"
+    },
+    {
+      "term": "code reading"
     }
   ],
   "related_identifiers": [
@@ -147,5 +223,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4fcfb9a7859833fa2477e9f96990c5be0b4fabe79318e03acd5852214376864e"
+  "source_hash": "eb429ab73ac017f32e4f1fb0777821162eae5f094b98a4255e985668963a9c8b"
 }

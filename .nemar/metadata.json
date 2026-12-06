@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
+  "description": "This dataset contains raw EEG recordings from 24 participants who read program code, collected to study fixation-related potentials in response to confusing code. The associated publication reports that confusing program code elicits a late frontal positivity. Data are in BIDS format as BrainVision recordings (500 Hz, about 20.7 hours in total) and are a signal-identical conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Brain Products system at a 500 Hz sampling rate during a program-code reading task (aocfrp). Markers are provided in BrainVision files and in events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Bergum, Annabelle": {
       "orcid": "0000-0002-9953-4904",
@@ -79,6 +84,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fixation-related potentials"
+    },
+    {
+      "term": "program comprehension"
+    },
+    {
+      "term": "code reading"
+    },
+    {
+      "term": "late frontal positivity"
+    },
+    {
+      "term": "eye tracking"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.14229849",
@@ -106,14 +131,11 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.22 GB (49 files)"
   ],
@@ -125,27 +147,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains raw EEG recordings from 24 participants who read program code in an eye-tracking and EEG co-registration paradigm. It supports the analysis of fixation-related potentials, in particular a late frontal positivity elicited by confusing program code. The data are a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with Brain Products amplifiers at a sampling rate of 500 Hz and stored in BrainVision format. The task is labelled aocfrp. Event markers are provided in events.tsv. The study was approved by the ethics committee of the Faculty of Human and Business Sciences at Saarland University.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fixation-related potentials"
-    },
-    {
-      "term": "program comprehension"
-    },
-    {
-      "term": "confusing code"
-    },
-    {
-      "term": "late frontal positivity"
-    },
-    {
-      "term": "eye tracking"
-    }
-  ],
-  "source_hash": "fd8f8333e49dab38a86997f77d25c56939f4fd55bf8fb9cf31c11c8e0413ea4d"
+  "source_hash": "4fcfb9a7859833fa2477e9f96990c5be0b4fabe79318e03acd5852214376864e"
 }

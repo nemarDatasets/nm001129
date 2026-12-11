@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
-  "description": "Raw BIDS-formatted EEG and EOG recordings from 24 right-handed programmers who read Java code snippets, half of which contained an atom of confusion and half of which were semantically equivalent clean versions. EEG was recorded together with eye tracking, which allows fixation-related potentials to be analyzed. The dataset supports research on the neural correlates of program comprehension and code confusion, including a late frontal positivity.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz with a Brain Products BrainAmp DC amplifier from 28 scalp electrodes (10-20 system, left mastoid reference, AFz ground) and 4 bipolar EOG electrodes. Eye movements were recorded simultaneously with a Tobii Pro Spectrum tracker at 1200 Hz. Each participant read 72 Java snippets across 3 blocks of 24 trials at their own pace, reported the program output, and rated perceived difficulty.",
+  "description": "Raw BIDS-formatted EEG and EOG recordings from 24 right-handed programmers who read Java code snippets, half of which contained an atom of confusion. Participants reported the program output and rated perceived difficulty while EEG and eye-tracking were recorded, enabling fixation-related potential analysis of confusing code. The data accompany a study reporting a late frontal positivity elicited by confusing program code.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz with a Brain Products BrainAmp DC amplifier from 28 scalp electrodes (10-20 system, left mastoid reference, AFz ground) and 4 bipolar EOG electrodes. Each participant read 72 Java snippets (36 with an atom of confusion, 36 semantically equivalent clean versions) across 3 blocks while eye movements were tracked with a Tobii Pro Spectrum at 1200 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -165,6 +165,11 @@
       "term": "EEG"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "fixation-related potentials"
     },
     {
@@ -217,11 +222,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "eb429ab73ac017f32e4f1fb0777821162eae5f094b98a4255e985668963a9c8b"
+  "source_hash": "a0f9b38edf281800d5a5c321321f35f08115a8c7c64e430b9fc0294a2ebc8443"
 }

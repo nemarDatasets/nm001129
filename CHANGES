@@ -1,3 +1,6 @@
+1.0.4 2026-12-11
+  - Cure .gitattributes, metadata/SourceDatasets version, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+
 1.0.3 2026-12-06
   - Standardized SourceDatasets URL to canonical DOI URL https://doi.org/10.5281/zenodo.14229849 (Version '1.0.0'), normalized Authors to full given+family names, and added CC-BY-4.0 LICENSE.
   - Populated BrainAmp DC hardware metadata (50 Hz mains, 0.016-250 Hz hardware bandpass, left mastoid reference, AFz ground, TaskDescription) across all 24 *_eeg.json sidecars, retyped VEOGP/VEOGM/HEOGP/HEOGM as EOG across all 24 *_channels.tsv files (28 EEG + 4 EOG), and moved marker Levels onto trial_type in all 24 *_events.json files.
@@ -17,4 +20,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Dataset for "Fixation-related potentials reveal that confusing program code elicits a late frontal positivity" (DOI 10.5281/zenodo.14229849): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Dataset for "Fixation-related potentials reveal that confusing program code elicits a late frontal positivity" (DOI 10.5281/zenodo.14229849): recordings converted preserving the signals.

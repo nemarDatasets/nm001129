@@ -30,5 +30,6 @@
     "Our study was approved by the ethics committee of the Faculty of Human and Business Sciences at Saarland University. The experiment was conducted according to the relevant guidelines and regulations provided by the ethical review board."
   ],
   "Version": "1.0.6",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001129"
 }

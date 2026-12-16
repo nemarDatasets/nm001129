@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for \"Fixation-related potentials reveal that confusing program code elicits a late frontal positivity\"",
-  "description": "Raw BIDS-EEG conversion of a dataset of 24 right-handed programmers who read Java code snippets while EEG and eye tracking were recorded. Half of the snippets contained an 'atom of confusion' and half were semantically equivalent clean versions. The data support fixation-related potential analyses showing that confusing code elicits a late frontal positivity.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz with a Brain Products BrainAmp DC amplifier from 28 scalp electrodes and 4 bipolar EOG electrodes (10-20 system, left mastoid reference, AFz ground). Eye tracking was recorded simultaneously with a Tobii Pro Spectrum at 1,200 Hz. Each participant read 72 Java snippets (36 with an atom of confusion, 36 clean) across 3 blocks at their own pace. They reported the program output and rated perceived difficulty.",
+  "description": "Raw BIDS-formatted EEG and EOG recordings from 24 right-handed programmers who read Java code snippets, half containing an \"atom of confusion\" and half semantically equivalent clean versions. Data were recorded simultaneously with eye tracking to study fixation-related potentials during program comprehension. The dataset accompanies a study reporting that confusing code elicits a late frontal positivity.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz with a Brain Products BrainAmp DC amplifier from 28 scalp electrodes (10-20 system, left mastoid reference, AFz ground) plus 4 bipolar EOG electrodes. Participants read 72 Java snippets across 3 blocks at their own pace, reported the program output, and rated perceived difficulty while Tobii Pro Spectrum eye tracking (1,200 Hz) was recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -165,10 +165,12 @@
       "term": "EEG"
     },
     {
-      "term": "fixation-related potentials"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "eye tracking"
+      "term": "fixation-related potentials"
     },
     {
       "term": "program comprehension"
@@ -177,7 +179,10 @@
       "term": "atoms of confusion"
     },
     {
-      "term": "code reading"
+      "term": "eye tracking"
+    },
+    {
+      "term": "late frontal positivity"
     }
   ],
   "related_identifiers": [
@@ -225,5 +230,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7406a76a9ddaba662d793408021c80ddbb5a0e9a6d7bf5d734dc8ed69d27c784"
+  "source_hash": "96e73f19efb2111e7575cb17a51dc8b2e06b5b3a6687be2f0eb0504a2a5d4501"
 }
